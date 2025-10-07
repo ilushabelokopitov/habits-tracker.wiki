@@ -31,7 +31,7 @@
 - [ ] Данные сохраняются после выхода.
 
 ## 6. Связанные задачи
-- Добавление привычек — lisiyvovchik-ux/habits-tracker#1  
-- Отметка выполнения — lisiyvovchik-ux/habits-tracker#2  
-- Статистика и прогресс — lisiyvovchik-ux/habits-tracker#3  
-- Редактирование и удаление — lisiyvovchik-ux/habits-tracker#4
+- Добавление привычек — [1](https://github.com/ilushabelokopitov/habits-tracker/issues/1)  
+- Отметка выполнения — [2](https://github.com/ilushabelokopitov/habits-tracker/issues/2)  
+- Статистика и прогресс — [3](https://github.com/ilushabelokopitov/habits-tracker/issues/3) 
+- Редактирование и удаление — [4](https://github.com/ilushabelokopitov/habits-tracker/issues/4)
